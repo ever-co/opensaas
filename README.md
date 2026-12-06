@@ -6,7 +6,7 @@ The platform is **Headless** / **API-first** (REST & GraphQL) / **BaaS** (Backen
 
 ## Use cases
 
-- Connect with existed single or multi-tenant software to quickly setup SaaS offering. We are using it with our own platforms (https://github.com/ever-co/ever-demand, https://github.com/ever-co/ever-gauzy, https://github.com/ever-co/ever-traduora, etc) to build own SaaS solutions.
+- Connect with existed single or multi-tenant software to quickly setup SaaS offering. We are using it with our own platforms (https://github.com/ever-co/demand, https://github.com/ever-co/gauzy, https://github.com/ever-co/traduora, etc) to build own SaaS solutions.
 
 - SaaS solution boilerplate. Allows to run SaaS product in few days instead of few months.
 
